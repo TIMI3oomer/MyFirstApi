@@ -8,10 +8,10 @@ namespace depemp.modles
         [Key]
         public Guid id { get; set; } = Guid.NewGuid();
         [Required]
-        public string Name { get; set; }
+        public required string Name { get; set; }
         public Guid DepartmentId { get; set; }
         [ForeignKey("DepartmentId")]
-        public Department Department { get; set; }
+        public Department? Department { get; set; }
 
 
     }
