@@ -55,3 +55,8 @@ appsettings.Local.json
 # OS files
 .DS_Store
 Thumbs.db
+
+# Build output
+[Bb]in/
+[Oo]bj/
+.vs/
